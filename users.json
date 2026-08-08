@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "name": "User 2",
+    "age": 30,
+    "email": "user2@gmail.com"
+  },
+  {
+    "name": "Add your name in the body",
+    "id": 3
+  },
+  {
+    "name": "User 2",
+    "age": 30,
+    "email": "user@gmail.com",
+    "id": 4
+  }
+]
