@@ -40,7 +40,7 @@ const server = http.createServer((req, res) => {
                     return;
                 }
  
-                // Fixed: use Math.max instead of relying on last array element
+              
                 const newId = users.length > 0
                     ? Math.max(...users.map(u => u.id)) + 1
                     : 1;
@@ -122,7 +122,7 @@ const server = http.createServer((req, res) => {
                         return;
                     }
  
-                    // Fixed: generic message instead of "age updated" only
+                    
                     res.writeHead(200, { "Content-Type": "application/json" });
                     res.end(JSON.stringify({ message: "User updated successfully." }));
                 });
